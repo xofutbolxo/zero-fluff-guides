@@ -20,7 +20,7 @@
 {
  "slug": "grocery-savings",
  "title": "Grocery Savings",
- "subtitle": "Spending Less Every Week on Any Income",
+ "subtitle": "Setting a Weekly Grocery Budget on Any Income",
  "author": "Dan Orwin",
  "niche": "Personal Finance",
  "accent": "#21694A",
@@ -38,7 +38,7 @@
    "id": "ch1",
    "label": "Chapter 1",
    "short": "Ch 1",
-   "title": "One Weekly System Beats a Pile of Tips",
+   "title": "One Weekly Number, One Weekly Routine",
    "step": "Gather every grocery receipt and every grocery line from your bank or card statements for your last four weeks of shopping, and put them in one place.",
    "fields": [
     {
@@ -406,7 +406,7 @@
 <script src="/assets/worksheet/worksheet.js?v=6"></script>
 <script>
 /* This page only (the shared template is unchanged): the Grocery Savings numbers, all weekly.
-   Ch 2: current weekly spend = average of the weekly totals entered (or a monthly total / 4.33), rounded to the dollar.
+   Ch 2: current weekly spend = average of the weekly totals entered (or a monthly total x 12 / 52), rounded to the dollar.
    Ch 3: meals at home = breakfasts + lunches + dinners; cost per meal = weekly spend / meals.
    Ch 4: weekly grocery number = weekly spend x (1 - cut%); per meal at that number; difference per week,
          per month (x 52 / 12) and per year (x 52), "if you hit your number".
@@ -434,7 +434,7 @@
     for (i = 1; i <= 4; i++) { var v = amount('week' + i); if (v !== null) w.push(v); }
     o.weeks = w; o.month = amount('monthTotal');
     if (w.length) { var s = 0; for (i = 0; i < w.length; i++) s += w[i]; o.sum = s; o.spend = Math.round(s / w.length); o.how = 'weeks'; }
-    else if (o.month !== null) { o.spend = Math.round(o.month / 4.33); o.how = 'month'; }
+    else if (o.month !== null) { o.spend = Math.round(o.month * 12 / 52); o.how = 'month'; }
     else o.spend = null;
     var b = amount('breakfasts'), l = amount('lunches'), d = amount('dinners');
     o.meals = (b !== null || l !== null || d !== null) ? (b || 0) + (l || 0) + (d || 0) : null;
@@ -470,7 +470,7 @@
       var parts = []; for (i = 0; i < o.weeks.length; i++) parts.push(money(o.weeks[i]));
       t.spend = 'Current weekly spend: (' + parts.join(' + ') + ') ÷ ' + o.weeks.length + ' = ' + money(o.spend) + ' a week' +
         (o.weeks.length < 4 ? ' (enter all four weeks for a fair average).' : '.');
-    } else if (o.how === 'month') t.spend = 'Current weekly spend: ' + money(o.month) + ' ÷ 4.33 = ' + money(o.spend) + ' a week.';
+    } else if (o.how === 'month') t.spend = 'Current weekly spend: ' + money(o.month) + ' x 12 ÷ 52 = ' + money(o.spend) + ' a week.';
     if (o.meals !== null) t.meals = 'Meals at home: ' + o.meals + ' a week.' + (o.cpm !== null ? ' Cost per meal: ' + money(o.spend) + ' ÷ ' + o.meals + ' = ' + cents(o.cpm) + '.' : ' Enter your weekly spend in Chapter 2 to see your cost per meal.');
     if (o.number !== null) {
       t.number = 'Weekly grocery number: ' + money(o.spend) + ' x ' + (Math.round((100 - o.pct) * 100) / 10000) + ' = ' + money(o.number) + '.' +
@@ -538,7 +538,7 @@
   function printFigures() {
     if (!printEl || printEl.className !== 'paper' || document.getElementById('gs-print')) return;
     var o = figures(), v = function (x, f) { return x !== null && x !== undefined ? f(x) : ''; };
-    var r1 = printRow('Current weekly spend (average, or month ÷ 4.33)', v(o.spend, money)); r1.id = 'gs-print';
+    var r1 = printRow('Current weekly spend (average, or month x 12 ÷ 52)', v(o.spend, money)); r1.id = 'gs-print';
     after('Monthly total', [r1]);
     after('Dinners at home', [printRow('Meals at home per week (total)', v(o.meals, String)),
                                              printRow('Cost per meal (weekly spend ÷ meals)', v(o.cpm, cents))]);
