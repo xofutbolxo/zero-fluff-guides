@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light only">
+<title>Grocery Savings: Worksheets | Zero Fluff Guides</title>
+<meta name="description" content="Free worksheets for Grocery Savings by Dan Orwin. Your answers stay on your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Oswald:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/worksheet/worksheet.css?v=7">
+</head>
+<body>
+<!-- One small file per book: everything book-specific is in the JSON below. The shared template is /assets/worksheet/. -->
+<div id="zfg-worksheet"></div>
+<noscript><p style="max-width:640px;margin:40px auto;padding:0 16px;font-family:Georgia,serif">This worksheet needs JavaScript turned on. Nothing is sent anywhere; your answers stay in your browser.</p></noscript>
+<script type="application/json" id="zfg-book">
+{
+ "slug": "grocery-savings",
+ "title": "Grocery Savings",
+ "subtitle": "Spending Less Every Week on Any Income",
+ "author": "Dan Orwin",
+ "niche": "Personal Finance",
+ "accent": "#21694A",
+ "accentSoft": "#E4EFE8",
+ "planSection": "conclusion",
+ "printLayout": 2,
+ "printExtras": {
+  "notes": true,
+  "checkboxes": "box",
+  "lists": "numbered"
+ },
+ "intro": "One section for each chapter. The links in the book jump straight to the matching section. Fill in what you have; the numbers update as you type and your answers save on this device.",
+ "sections": [
+  {
+   "id": "ch1",
+   "label": "Chapter 1",
+   "short": "Ch 1",
+   "title": "One Weekly System Beats a Pile of Tips",
+   "step": "Gather every grocery receipt and every grocery line from your bank or card statements for your last four weeks of shopping, and put them in one place.",
+   "fields": [
+    {
+     "type": "checkbox",
+     "key": "gathered",
+     "label": "Last four weeks of grocery receipts and statement lines are in one place",
+     "summary": "Four weeks of receipts gathered"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "label": "Chapter 2",
+   "short": "Ch 2",
+   "title": "Your Real Weekly Grocery Spend Now",
+   "step": "Write down today's date, your current weekly grocery spend and the definition of groceries you used to reach it, and don't change how you shop until all three are recorded.",
+   "fields": [
+    {
+     "type": "date",
+     "key": "startDate",
+     "label": "Today's date",
+     "summary": "Starting date"
+    },
+    {
+     "type": "note",
+     "text": "Enter each full week's grocery total, with non-food items taken out. If you only have a monthly figure, leave the weeks empty and enter the month instead."
+    },
+    {
+     "type": "money",
+     "key": "week1",
+     "label": "Week 1 grocery total",
+     "summary": "Week 1",
+     "narrow": true,
+     "placeholder": "e.g. 285"
+    },
+    {
+     "type": "money",
+     "key": "week2",
+     "label": "Week 2 grocery total",
+     "summary": "Week 2",
+     "narrow": true,
+     "placeholder": "e.g. 320"
+    },
+    {
+     "type": "money",
+     "key": "week3",
+     "label": "Week 3 grocery total",
+     "summary": "Week 3",
+     "narrow": true,
+     "placeholder": "e.g. 305"
+    },
+    {
+     "type": "money",
+     "key": "week4",
+     "label": "Week 4 grocery total",
+     "summary": "Week 4",
+     "narrow": true,
+     "placeholder": "e.g. 290"
+    },
+    {
+     "type": "money",
+     "key": "monthTotal",
+     "label": "Or: one full month's grocery total (used only if the weeks are empty)",
+     "summary": "Monthly total",
+     "narrow": true,
+     "placeholder": "e.g. 1040"
+    },
+    {
+     "type": "textarea",
+     "key": "definition",
+     "label": "Your definition of groceries (including your call on alcohol)",
+     "summary": "Groceries means",
+     "placeholder": "e.g. Food and drink to eat at home, snacks included. Alcohol kept separate."
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "label": "Chapter 3",
+   "short": "Ch 3",
+   "title": "Your Cost Per Meal",
+   "step": "Divide your current weekly grocery spend by the number of breakfasts, lunches and dinners your household eats from its own groceries in a typical week, and write that cost per meal next to your starting figure.",
+   "fields": [
+    {
+     "type": "number",
+     "key": "breakfasts",
+     "label": "Breakfasts eaten at home per week (everyone counted)",
+     "summary": "Breakfasts at home",
+     "narrow": true,
+     "placeholder": "e.g. 28"
+    },
+    {
+     "type": "number",
+     "key": "lunches",
+     "label": "Lunches from your groceries per week",
+     "summary": "Lunches at home",
+     "narrow": true,
+     "placeholder": "e.g. 14"
+    },
+    {
+     "type": "number",
+     "key": "dinners",
+     "label": "Dinners eaten at home per week",
+     "summary": "Dinners at home",
+     "narrow": true,
+     "placeholder": "e.g. 28"
+    },
+    {
+     "type": "textarea",
+     "key": "mixedRule",
+     "label": "Your rule for mixed meals (part from home, part bought)",
+     "summary": "Mixed-meal rule",
+     "placeholder": "e.g. Main part from home = a meal at home."
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "label": "Chapter 4",
+   "short": "Ch 4",
+   "title": "Your Weekly Grocery Number",
+   "step": "Write down your weekly grocery number, which is your current weekly spend minus the percentage cut you choose, along with what the difference comes to per week, per month and per year if you hit it.",
+   "fields": [
+    {
+     "type": "percent",
+     "key": "cutPct",
+     "label": "Your cut below your current weekly spend (%)",
+     "summary": "Your cut",
+     "narrow": true,
+     "placeholder": "e.g. 15"
+    },
+    {
+     "type": "note",
+     "text": "Each difference figure is what it adds up to if you hit your number. It is not a promise of savings."
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "label": "Chapter 5",
+   "short": "Ch 5",
+   "title": "Shop Your Kitchen First",
+   "step": "Before you plan next week, check your fridge, freezer and pantry, and write everything that needs using soon at the top of your shopping list, oldest first, above anything you plan to buy.",
+   "fields": [
+    {
+     "type": "money",
+     "key": "waste",
+     "label": "One-week waste check: food thrown out",
+     "summary": "Waste check (one week)",
+     "narrow": true,
+     "placeholder": "e.g. 25"
+    },
+    {
+     "type": "textarea",
+     "key": "useSoon",
+     "label": "Use-soon items for the top of your list, oldest first",
+     "summary": "Use soon",
+     "rows": 3,
+     "placeholder": "e.g. Half a bag of spinach, opened cheese, leftover rice"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "label": "Chapter 6",
+   "short": "Ch 6",
+   "title": "Plan the Week Around What You Already Have",
+   "step": "Write next week's meal plan for every meal your household will eat from its own groceries, giving each use-soon item from the top of your list a specific day before you add anything new.",
+   "fields": [
+    {
+     "type": "checkbox",
+     "key": "planWritten",
+     "label": "Next week's meal plan is written, with every use-soon item given a day",
+     "summary": "Meal plan written"
+    },
+    {
+     "type": "text",
+     "key": "flexDinner",
+     "label": "Your flexible dinner from on-hand staples",
+     "summary": "Flexible dinner",
+     "placeholder": "e.g. Rice, eggs and frozen vegetables"
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "label": "Chapter 7",
+   "short": "Ch 7",
+   "title": "Unit Prices: Compare Like With Like",
+   "step": "On your next shop, pick one item from your list that comes in two sizes, divide each option's price by its size in the same unit, and buy the cheaper one only if your household will use all of it.",
+   "fields": [
+    {
+     "type": "text",
+     "key": "unitItem",
+     "label": "Item you compared",
+     "summary": "Item compared",
+     "placeholder": "e.g. Yogurt"
+    },
+    {
+     "type": "text",
+     "key": "unitName",
+     "label": "Unit (the same for both options)",
+     "summary": "Unit",
+     "narrow": true,
+     "placeholder": "e.g. ounce"
+    },
+    {
+     "type": "money",
+     "key": "priceA",
+     "label": "Option A: price",
+     "summary": "Option A price",
+     "narrow": true,
+     "placeholder": "e.g. 3.99"
+    },
+    {
+     "type": "number",
+     "key": "sizeA",
+     "label": "Option A: size, in that unit",
+     "summary": "Option A size",
+     "narrow": true,
+     "placeholder": "e.g. 32"
+    },
+    {
+     "type": "money",
+     "key": "priceB",
+     "label": "Option B: price",
+     "summary": "Option B price",
+     "narrow": true,
+     "placeholder": "e.g. 1.25"
+    },
+    {
+     "type": "number",
+     "key": "sizeB",
+     "label": "Option B: size, in that unit",
+     "summary": "Option B size",
+     "narrow": true,
+     "placeholder": "e.g. 5.3"
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "label": "Chapter 8",
+   "short": "Ch 8",
+   "title": "Your Price Book",
+   "step": "Go through your four weeks of receipts, choose up to 20 staples you buy most often, and write each one's usual price, lowest price seen and stock-up price as a unit price.",
+   "fields": [
+    {
+     "type": "list",
+     "key": "priceBook",
+     "count": 20,
+     "itemLabel": "Staple",
+     "label": "Up to 20 staples. For each: item and unit, usual price, lowest price seen, stock-up price (all as unit prices).",
+     "summary": "Price book",
+     "placeholders": [
+      "e.g. Rice, per pound: usual $1.30 · lowest $1.30 · stock up at $1.30 or less"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch9",
+   "label": "Chapter 9",
+   "short": "Ch 9",
+   "title": "At the Store and at Checkout",
+   "step": "After your next shop, check every line of the receipt against your list and the shelf prices you saw before you walk out of the store.",
+   "fields": [
+    {
+     "type": "checkbox",
+     "key": "receiptChecked",
+     "label": "Receipt checked line by line before leaving the store",
+     "summary": "Receipt checked"
+    },
+    {
+     "type": "textarea",
+     "key": "swaps",
+     "label": "Swaps written on your list (item: swap)",
+     "summary": "Swaps",
+     "placeholder": "e.g. Chicken thighs: whole chicken"
+    }
+   ]
+  },
+  {
+   "id": "ch10",
+   "label": "Chapter 10",
+   "short": "Ch 10",
+   "title": "The Weekly Check-In and Keeping It Going",
+   "step": "Choose a fixed check-in day, and on it add up every grocery receipt from the past seven days and write the total next to your weekly number as the first line of your running total.",
+   "fields": [
+    {
+     "type": "text",
+     "key": "checkinDay",
+     "label": "Your fixed check-in day",
+     "summary": "Check-in day",
+     "narrow": true,
+     "placeholder": "e.g. Friday evening"
+    },
+    {
+     "type": "note",
+     "text": "Enter each week's actual grocery spend this month. The running total compares it with your weekly number from Chapter 4."
+    },
+    {
+     "type": "money",
+     "key": "act1",
+     "label": "Week 1 actual spend",
+     "summary": "Week 1 actual",
+     "narrow": true,
+     "placeholder": "e.g. 262"
+    },
+    {
+     "type": "money",
+     "key": "act2",
+     "label": "Week 2 actual spend",
+     "summary": "Week 2 actual",
+     "narrow": true,
+     "placeholder": ""
+    },
+    {
+     "type": "money",
+     "key": "act3",
+     "label": "Week 3 actual spend",
+     "summary": "Week 3 actual",
+     "narrow": true,
+     "placeholder": ""
+    },
+    {
+     "type": "money",
+     "key": "act4",
+     "label": "Week 4 actual spend",
+     "summary": "Week 4 actual",
+     "narrow": true,
+     "placeholder": ""
+    },
+    {
+     "type": "money",
+     "key": "act5",
+     "label": "Week 5 actual spend (if this month has five check-ins)",
+     "summary": "Week 5 actual",
+     "narrow": true,
+     "placeholder": ""
+    }
+   ]
+  },
+  {
+   "id": "conclusion",
+   "label": "Conclusion · You Have the System. Now Run It.",
+   "short": "Your plan",
+   "title": "Your Plan at a Glance",
+   "step": "Set a recurring phone reminder for four weeks after your first check-in day, and when it goes off, average those four weekly totals and write the result next to the starting weekly spend you recorded in Chapter 2.",
+   "fields": [
+    {
+     "type": "checkbox",
+     "key": "reminderSet",
+     "label": "Reminder set for four weeks after your first check-in",
+     "summary": "Four-week reminder set"
+    },
+    {
+     "type": "summary"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="/assets/worksheet/worksheet.js?v=6"></script>
+<script>
+/* This page only (the shared template is unchanged): the Grocery Savings numbers, all weekly.
+   Ch 2: current weekly spend = average of the weekly totals entered (or a monthly total / 4.33), rounded to the dollar.
+   Ch 3: meals at home = breakfasts + lunches + dinners; cost per meal = weekly spend / meals.
+   Ch 4: weekly grocery number = weekly spend x (1 - cut%); per meal at that number; difference per week,
+         per month (x 52 / 12) and per year (x 52), "if you hit your number".
+   Ch 7: unit price = price / size for two options, and which is cheaper per unit.
+   Ch 10: each week's actual against the number, and the running total (number x weeks entered vs actual).
+   Plan at a Glance: the same figures in one line. Plain ES5, like the template. */
+(function () {
+  var root = document.getElementById('zfg-worksheet');
+  if (!root || !window.MutationObserver) return;
+  function amount(key) {
+    var el = document.getElementById('f-' + key);
+    var v = el ? String(el.value).replace(/[$,%\s]/g, '') : '';
+    return v !== '' && !isNaN(+v) ? +v : null;
+  }
+  function money(x) {
+    var neg = x < 0, a = Math.abs(x), r = Math.round(a * 100) / 100;
+    var s = (r % 1 === 0) ? String(r) : r.toFixed(2);
+    var p = s.split('.');
+    return (neg ? '-$' : '$') + p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (p[1] ? '.' + p[1] : '');
+  }
+  function cents(x) { return '$' + (Math.round(x * 100) / 100).toFixed(2); }
+  function perUnit(x) { return x < 1 ? 'about ' + (Math.round(x * 1000) / 10) + ' cents' : 'about ' + cents(x); }
+  function figures() {
+    var o = {}, w = [], i;
+    for (i = 1; i <= 4; i++) { var v = amount('week' + i); if (v !== null) w.push(v); }
+    o.weeks = w; o.month = amount('monthTotal');
+    if (w.length) { var s = 0; for (i = 0; i < w.length; i++) s += w[i]; o.sum = s; o.spend = Math.round(s / w.length); o.how = 'weeks'; }
+    else if (o.month !== null) { o.spend = Math.round(o.month / 4.33); o.how = 'month'; }
+    else o.spend = null;
+    var b = amount('breakfasts'), l = amount('lunches'), d = amount('dinners');
+    o.meals = (b !== null || l !== null || d !== null) ? (b || 0) + (l || 0) + (d || 0) : null;
+    o.cpm = o.spend !== null && o.meals > 0 ? o.spend / o.meals : null;
+    o.pct = amount('cutPct');
+    o.number = o.spend !== null && o.pct !== null && o.pct >= 0 && o.pct < 100 ? Math.round(o.spend * (100 - o.pct)) / 100 : null;
+    o.cpmNum = o.number !== null && o.meals > 0 ? o.number / o.meals : null;
+    o.diff = o.number !== null ? o.spend - o.number : null;
+    o.unitName = (document.getElementById('f-unitName') || {}).value || 'unit';
+    var pa = amount('priceA'), sa = amount('sizeA'), pb = amount('priceB'), sb = amount('sizeB');
+    o.ua = pa !== null && sa > 0 ? pa / sa : null; o.ub = pb !== null && sb > 0 ? pb / sb : null;
+    o.acts = []; for (i = 1; i <= 5; i++) { var a = amount('act' + i); if (a !== null) o.acts.push([i, a]); }
+    return o;
+  }
+  function anchorFor(afterKey) {
+    if (afterKey.charAt(0) === '#') { var sec = document.getElementById(afterKey.slice(1)); return sec ? sec.querySelector('.ws-field') : null; }
+    return document.getElementById('f-' + afterKey);
+  }
+  function line(id, afterKey) {
+    var el = document.getElementById(id);
+    if (el) return el;
+    var field = anchorFor(afterKey);
+    while (field && field.parentNode && !/\bws-field\b/.test(field.className || '')) field = field.parentNode;
+    if (!field || !field.parentNode) return null;
+    el = document.createElement('p'); el.id = id; el.className = 'ws-note'; el.setAttribute('aria-live', 'polite');
+    field.parentNode.insertBefore(el, field.nextSibling);
+    return el;
+  }
+  function set(el, text) { if (!el) return; el.textContent = text || ''; el.style.display = text ? '' : 'none'; }
+  function texts(o) {
+    var t = {}, i;
+    if (o.how === 'weeks') {
+      var parts = []; for (i = 0; i < o.weeks.length; i++) parts.push(money(o.weeks[i]));
+      t.spend = 'Current weekly spend: (' + parts.join(' + ') + ') ÷ ' + o.weeks.length + ' = ' + money(o.spend) + ' a week' +
+        (o.weeks.length < 4 ? ' (enter all four weeks for a fair average).' : '.');
+    } else if (o.how === 'month') t.spend = 'Current weekly spend: ' + money(o.month) + ' ÷ 4.33 = ' + money(o.spend) + ' a week.';
+    if (o.meals !== null) t.meals = 'Meals at home: ' + o.meals + ' a week.' + (o.cpm !== null ? ' Cost per meal: ' + money(o.spend) + ' ÷ ' + o.meals + ' = ' + cents(o.cpm) + '.' : ' Enter your weekly spend in Chapter 2 to see your cost per meal.');
+    if (o.number !== null) {
+      t.number = 'Weekly grocery number: ' + money(o.spend) + ' x ' + (Math.round((100 - o.pct) * 100) / 10000) + ' = ' + money(o.number) + '.' +
+        (o.cpmNum !== null ? ' Per meal: ' + money(o.number) + ' ÷ ' + o.meals + ' = ' + cents(o.cpmNum) + '.' : '') +
+        ' If you hit your number, the difference is ' + money(o.diff) + ' a week, ' + money(o.diff * 52) + ' a year (x 52) and ' + money(Math.round(o.diff * 52 / 12 * 100) / 100) + ' a month (x 52 ÷ 12).';
+    }
+    if (o.ua !== null || o.ub !== null) {
+      var u = [];
+      if (o.ua !== null) u.push('Option A: ' + perUnit(o.ua) + ' per ' + o.unitName);
+      if (o.ub !== null) u.push('Option B: ' + perUnit(o.ub) + ' per ' + o.unitName);
+      var w = '';
+      if (o.ua !== null && o.ub !== null) w = o.ua === o.ub ? ' Same price per ' + o.unitName + '.' : ' Option ' + (o.ua < o.ub ? 'A' : 'B') + ' is cheaper per ' + o.unitName + ', if your household will use all of it.';
+      t.unit = u.join('. ') + '.' + w;
+    }
+    if (o.acts.length) {
+      if (o.number === null) t.check = 'Set your weekly grocery number in Chapter 4 to see each week against it.';
+      else {
+        var lines = [], tot = 0;
+        for (i = 0; i < o.acts.length; i++) { var d = o.acts[i][1] - o.number; tot += o.acts[i][1];
+          lines.push('Week ' + o.acts[i][0] + ': ' + money(o.acts[i][1]) + ', ' + (d === 0 ? 'on your number' : money(Math.abs(d)) + (d > 0 ? ' over' : ' under'))); }
+        var target = o.number * o.acts.length, g = tot - target;
+        t.check = lines.join('. ') + '. Running total: target ' + money(o.number) + ' x ' + o.acts.length + ' = ' + money(target) + ', actual ' + money(tot) +
+          ', so the month so far is ' + (g === 0 ? 'on target' : money(Math.abs(g)) + (g > 0 ? ' over.' : ' under.'));
+      }
+    }
+    var gl = [];
+    if (o.spend !== null) gl.push('Weekly spend ' + money(o.spend));
+    if (o.cpm !== null) gl.push(cents(o.cpm) + ' a meal');
+    if (o.number !== null) gl.push('weekly number ' + money(o.number));
+    if (o.diff !== null) gl.push(money(o.diff) + ' a week if you hit it');
+    if (gl.length) t.glance = gl.join(' · ') + '.';
+    return t;
+  }
+  var LINES = [['gs-spend', 'monthTotal', 'spend'], ['gs-meals', 'dinners', 'meals'], ['gs-number', 'cutPct', 'number'],
+               ['gs-unit', 'sizeB', 'unit'], ['gs-check', 'act5', 'check'], ['gs-glance', '#conclusion', 'glance']];
+  var busy = false;
+  function refresh() {
+    if (busy) return; busy = true;
+    var t = texts(figures());
+    for (var i = 0; i < LINES.length; i++) set(line(LINES[i][0], LINES[i][1]), t[LINES[i][2]]);
+    busy = false;
+  }
+  root.addEventListener('input', refresh);
+  root.addEventListener('change', refresh);
+  new MutationObserver(function () {
+    for (var i = 0; i < LINES.length; i++) if (!document.getElementById(LINES[i][0]) && anchorFor(LINES[i][1])) { refresh(); return; }
+  }).observe(root, { childList: true, subtree: true });
+  refresh();
+
+  // Print view (paper layout): the same figures as write-in lines, filled in when the screen shows them, blank otherwise.
+  var printEl = document.getElementById('ws-print');
+  function printRow(label, value) {
+    var row = document.createElement('div'), lab = document.createElement('span'), val = document.createElement('span');
+    row.className = 'p-row'; lab.className = 'p-lab'; val.className = 'p-line';
+    lab.textContent = label; val.textContent = value || '';
+    row.appendChild(lab); row.appendChild(val);
+    return row;
+  }
+  function after(labelText, rows) {
+    var labs = printEl.getElementsByTagName('span'), at = null;
+    for (var i = 0; i < labs.length; i++) if (labs[i].className === 'p-lab' && labs[i].textContent === labelText) at = labs[i].parentNode;
+    if (!at) return;
+    for (var j = rows.length - 1; j >= 0; j--) at.parentNode.insertBefore(rows[j], at.nextSibling);
+  }
+  function printFigures() {
+    if (!printEl || printEl.className !== 'paper' || document.getElementById('gs-print')) return;
+    var o = figures(), v = function (x, f) { return x !== null && x !== undefined ? f(x) : ''; };
+    var r1 = printRow('Current weekly spend (average, or month ÷ 4.33)', v(o.spend, money)); r1.id = 'gs-print';
+    after('Monthly total', [r1]);
+    after('Dinners at home', [printRow('Meals at home per week (total)', v(o.meals, String)),
+                                             printRow('Cost per meal (weekly spend ÷ meals)', v(o.cpm, cents))]);
+    after('Your cut', [printRow('Weekly grocery number (spend minus your cut)', v(o.number, money)),
+      printRow('Cost per meal at your number', v(o.cpmNum, cents)),
+      printRow('Difference per week, if you hit your number', v(o.diff, money)),
+      printRow('Per month (x 52 ÷ 12)', v(o.diff, function (d) { return money(Math.round(d * 52 / 12 * 100) / 100); })),
+      printRow('Per year (x 52)', v(o.diff, function (d) { return money(d * 52); }))]);
+    after('Option B size', [printRow('Option A unit price (price ÷ size)', v(o.ua, perUnit)), printRow('Option B unit price (price ÷ size)', v(o.ub, perUnit))]);
+    var tot = 0; for (var i = 0; i < o.acts.length; i++) tot += o.acts[i][1];
+    after('Week 5 actual', [printRow('Running total: target (number x weeks)', o.number !== null && o.acts.length ? money(o.number * o.acts.length) : ''),
+      printRow('Running total: actual', o.acts.length ? money(tot) : '')]);
+    var hs = printEl.getElementsByTagName('h2');
+    for (var k = 0; k < hs.length; k++) if (hs[k].textContent === 'Your Plan at a Glance') {
+      var sec = hs[k].parentNode;
+      sec.appendChild(printRow('Current weekly spend', v(o.spend, money)));
+      sec.appendChild(printRow('Cost per meal', v(o.cpm, cents)));
+      sec.appendChild(printRow('Weekly grocery number', v(o.number, money)));
+      sec.appendChild(printRow('Difference per week, if you hit it', v(o.diff, money)));
+    }
+  }
+  if (window.ZFGWorksheet) window.ZFGWorksheet.afterPrint = printFigures;
+  printFigures();
+})();
+</script>
+</body>
+</html>
